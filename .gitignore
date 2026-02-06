@@ -1,0 +1,51 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Media files (large)
+backend/media/audio/*
+backend/media/video/*
+backend/media/clips/*
+backend/media/thumbnails/*
+!backend/media/**/.gitkeep
+
+# Docker
+postgres_data/
+
+# Google credentials
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!tailwind.config.json
+!components.json
+
+# Logs
+*.log
